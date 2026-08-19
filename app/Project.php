@@ -12,11 +12,11 @@ class Project extends Model
 
     public $table = 'projects';
 
-    protected $dates = [
-        'start_date',
-        'created_at',
-        'updated_at',
-        'deleted_at',
+    protected $casts = [
+        'start_date' => 'datetime',
+        'created_at' => 'datetime',
+        'updated_at' => 'datetime',
+        'deleted_at' => 'datetime',
     ];
 
     protected $fillable = [

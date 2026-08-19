@@ -12,11 +12,11 @@ class Transaction extends Model
 
     public $table = 'transactions';
 
-    protected $dates = [
-        'updated_at',
-        'created_at',
-        'deleted_at',
-        'transaction_date',
+    protected $casts = [
+        'updated_at' => 'datetime',
+        'created_at' => 'datetime',
+        'deleted_at' => 'datetime',
+        'transaction_date' => 'datetime',
     ];
 
     protected $fillable = [
